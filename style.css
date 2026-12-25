@@ -230,6 +230,165 @@ li {
     background-color: #eef2fb;
 }
 
+.welcome-text {
+    color: #5b667a;
+    margin-bottom: 0;
+}
+
+.home-title {
+    margin-bottom: 4px;
+}
+
+.home-card .highlight-box {
+    margin: 18px 0;
+    border-left-color: #0b3d6e;
+}
+
+.home-card .button-row {
+    margin-top: 20px;
+}
+
+.home-card .btn {
+    background-color: #0b3d6e;
+}
+
+.home-card .btn:hover {
+    background-color: #082e54;
+}
+
+.home-card .btn-outline {
+    background-color: #ffffff;
+    color: #0b3d6e;
+    border: 1px solid #0b3d6e;
+}
+
+.home-card .btn-outline:hover {
+    background-color: #eef2fb;
+}
+
+/* ---------- Bio-data card ---------- */
+.biodata-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 36px 40px;
+    max-width: 720px;
+    margin: 0 auto;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.biodata-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0b3d6e;
+    margin-bottom: 20px;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.biodata-list p {
+    font-size: 1.02rem;
+    color: #333333;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.biodata-list p:last-child {
+    margin-bottom: 0;
+}
+
+.biodata-list strong {
+    color: #1f2937;
+    font-weight: 700;
+}
+
+/* ---------- Resume card (compact single-screen layout) ---------- */
+.resume-page .navbar {
+    padding: 8px 0;
+}
+
+.resume-page main {
+    padding: 14px 0;
+}
+
+.resume-page .footer {
+    padding: 10px 0;
+}
+
+.resume-card {
+    max-width: 900px;
+    padding: 18px 26px;
+}
+
+.resume-card .biodata-title {
+    font-size: 1.45rem;
+    margin-bottom: 10px;
+}
+
+.resume-section {
+    padding-top: 10px;
+    margin-top: 10px;
+    border-top: 1px solid #e8ecf4;
+}
+
+.resume-section:first-of-type {
+    padding-top: 0;
+    margin-top: 0;
+    border-top: none;
+}
+
+.resume-section h2 {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: #0b3d6e;
+    margin-bottom: 5px;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.resume-section h3 {
+    font-size: 0.94rem;
+    margin-bottom: 2px;
+}
+
+.resume-section p {
+    color: #333333;
+    font-size: 0.87rem;
+    line-height: 1.4;
+    margin-bottom: 3px;
+}
+
+.resume-section p:last-child {
+    margin-bottom: 0;
+}
+
+.resume-card .chips {
+    gap: 6px;
+}
+
+.resume-card .chip {
+    padding: 3px 10px;
+    font-size: 0.82rem;
+}
+
+.resume-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.resume-interests {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px 24px;
+    padding-left: 18px;
+}
+
+.resume-interests li {
+    font-size: 0.87rem;
+    margin-bottom: 0;
+    line-height: 1.45;
+}
+
 /* ---------- Footer ---------- */
 .footer {
     background-color: #2c3e66;
@@ -262,6 +421,19 @@ li {
 
     .card {
         padding: 20px 18px;
+    }
+
+    .biodata-card {
+        padding: 24px 20px;
+    }
+
+    .biodata-title {
+        font-size: 1.45rem;
+    }
+
+    .resume-grid,
+    .resume-interests {
+        grid-template-columns: 1fr;
     }
 
     h1 {
