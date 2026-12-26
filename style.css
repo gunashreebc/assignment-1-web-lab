@@ -4,9 +4,8 @@ body { background: #f2f4f8; color: #2f3542; line-height: 1.6; min-height: 100vh;
 .navbar { padding: 14px 0; position: sticky; top: 0; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
 .nav-inner { width: 90%; max-width: 1000px; margin: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
 .brand { font-size: 1.25rem; font-weight: bold; color: #fff; }
-.menu, .btns, .chips { display: flex; gap: 6px; }
-.btns, .chips { flex-wrap: wrap; }
-.btns { gap: 12px; margin-top: 20px; }
+.menu, .btns { display: flex; gap: 6px; }
+.btns { flex-wrap: wrap; gap: 12px; margin-top: 20px; }
 .menu a { color: #d6dced; text-decoration: none; font-size: .95rem; padding: 8px 14px; border-radius: 4px; }
 .menu a:hover { background: #3d5588; color: #fff; }
 .menu a.active { background: #fff; color: #2c3e66; font-weight: 600; }
@@ -16,8 +15,7 @@ h1, section h2 { color: #0b3d6e; }
 h1 { font-size: 1.75rem; margin-bottom: 20px; }
 .title { margin-bottom: 4px; }
 .role { color: #4b5b82; font-size: 1.05rem; margin-bottom: 18px; }
-.box, .chip { background: #eef2fb; }
-.box { border-left: 4px solid #0b3d6e; padding: 16px 18px; border-radius: 4px; margin: 18px 0; }
+.box { background: #eef2fb; border-left: 4px solid #0b3d6e; padding: 16px 18px; border-radius: 4px; margin: 18px 0; }
 .box p { margin-bottom: 8px; }
 .box p:last-child, .bio p:last-child { margin-bottom: 0; }
 .box p:last-child { color: #5b667a; }
@@ -36,7 +34,6 @@ section:first-of-type { padding: 0; margin: 0; border: none; }
 section h2 { font-size: 1.02rem; margin-bottom: 5px; }
 section h3 { font-size: .94rem; color: #1f2937; margin-bottom: 2px; }
 section p { font-size: .87rem; color: #333; line-height: 1.4; margin-bottom: 3px; }
-.chip { color: #2c3e66; border: 1px solid #cfd9f0; padding: 3px 10px; border-radius: 20px; font-size: .82rem; font-weight: 500; }
 .grid, .interests { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .interests { gap: 2px 24px; padding-left: 18px; font-size: .87rem; }
 .student-info { text-align: center; color: #000; font-size: 1.05rem; font-weight: 700; line-height: 1.35; margin-top: 18px; }
