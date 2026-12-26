@@ -1,477 +1,53 @@
-/* ---------- Reset ---------- */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+body { background: #f2f4f8; color: #2f3542; line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
+
+.navbar { background: #2c3e66; padding: 14px 0; position: sticky; top: 0; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
+.nav-inner { width: 90%; max-width: 1000px; margin: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+.brand { font-size: 1.25rem; font-weight: bold; color: #fff; }
+.menu { display: flex; gap: 6px; }
+.menu a { color: #d6dced; text-decoration: none; font-size: .95rem; padding: 8px 14px; border-radius: 4px; }
+.menu a:hover { background: #3d5588; color: #fff; }
+.menu a.active { background: #fff; color: #2c3e66; font-weight: 600; }
+
+main { flex: 1; padding: 35px 5% 50px; }
+.card { background: #fff; border-radius: 10px; padding: 36px 40px; max-width: 720px; margin: auto; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+h1 { font-size: 1.75rem; color: #0b3d6e; margin-bottom: 20px; }
+.title { margin-bottom: 4px; }
+.role { color: #4b5b82; font-size: 1.05rem; margin-bottom: 18px; }
+.box { background: #eef2fb; border-left: 4px solid #0b3d6e; padding: 16px 18px; border-radius: 4px; margin: 18px 0; }
+.box p { margin-bottom: 8px; }
+.muted { color: #5b667a; margin-bottom: 0 !important; }
+.btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.btn { background: #0b3d6e; color: #fff; padding: 10px 22px; text-decoration: none; border-radius: 5px; font-size: .95rem; }
+.btn:hover { background: #082e54; }
+.outline { background: #fff; color: #0b3d6e; border: 1px solid #0b3d6e; }
+.outline:hover { background: #eef2fb; }
+
+.bio p { font-size: 1.02rem; color: #333; margin-bottom: 12px; }
+.bio p:last-child { margin-bottom: 0; }
+
+.resume-page .navbar { padding: 8px 0; }
+.resume-page main { padding: 14px 5%; }
+.resume-page footer { padding: 10px 0; }
+.resume-card { max-width: 900px; padding: 18px 26px; }
+.resume-card h1 { font-size: 1.45rem; margin-bottom: 10px; }
+section { padding-top: 10px; margin-top: 10px; border-top: 1px solid #e8ecf4; }
+section:first-of-type { padding: 0; margin: 0; border: none; }
+section h2 { font-size: 1.02rem; color: #0b3d6e; margin-bottom: 5px; }
+section h3 { font-size: .94rem; color: #1f2937; margin-bottom: 2px; }
+section p { font-size: .87rem; color: #333; line-height: 1.4; margin-bottom: 3px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { background: #eef2fb; color: #2c3e66; border: 1px solid #cfd9f0; padding: 3px 10px; border-radius: 20px; font-size: .82rem; font-weight: 500; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.interests { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 24px; padding-left: 18px; font-size: .87rem; }
+
+.student-info { text-align: center; color: #000; font-size: 1.05rem; font-weight: 700; line-height: 1.35; margin-top: 18px; }
+.resume-page .student-info { font-size: .92rem; margin-top: 10px; }
+footer { background: #2c3e66; color: #c9d2e8; text-align: center; padding: 16px 0; font-size: .88rem; }
 
-body {
-    background-color: #f2f4f8;
-    color: #2f3542;
-    line-height: 1.6;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-}
-
-.container {
-    width: 90%;
-    max-width: 1000px;
-    margin: 0 auto;
-}
-
-/* ---------- Navigation bar ---------- */
-.navbar {
-    background-color: #2c3e66;
-    padding: 14px 0;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-}
-
-.navbar .container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.nav-brand {
-    font-size: 1.25rem;
-    font-weight: bold;
-    color: #ffffff;
-    letter-spacing: 0.5px;
-}
-
-.nav-menu {
-    display: flex;
-    list-style: none;
-    gap: 6px;
-}
-
-.nav-menu a {
-    display: block;
-    color: #d6dced;
-    text-decoration: none;
-    font-size: 0.95rem;
-    padding: 8px 14px;
-    border-radius: 4px;
-}
-
-.nav-menu a:hover {
-    background-color: #3d5588;
-    color: #ffffff;
-}
-
-.nav-menu a.active {
-    background-color: #ffffff;
-    color: #2c3e66;
-    font-weight: 600;
-}
-
-/* ---------- Page body ---------- */
-main {
-    flex: 1;
-    padding: 35px 0 50px;
-}
-
-/* White card holding the page content */
-.card {
-    background-color: #ffffff;
-    border: 1px solid #e1e5ee;
-    border-radius: 8px;
-    padding: 30px;
-}
-
-h1 {
-    font-size: 1.9rem;
-    color: #2c3e66;
-    margin-bottom: 6px;
-}
-
-.page-subtitle {
-    color: #6b7280;
-    border-bottom: 2px solid #e8ebf2;
-    padding-bottom: 18px;
-    margin-bottom: 26px;
-    font-size: 1rem;
-}
-
-h2 {
-    font-size: 1.2rem;
-    color: #2c3e66;
-    margin-bottom: 14px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-
-h3 {
-    font-size: 1.05rem;
-    color: #1f2937;
-    margin-bottom: 4px;
-}
-
-/* Each block inside the card */
-.block {
-    margin-bottom: 30px;
-}
-
-.block:last-child {
-    margin-bottom: 0;
-}
-
-p {
-    margin-bottom: 8px;
-    font-size: 1rem;
-}
-
-ul {
-    padding-left: 20px;
-}
-
-li {
-    margin-bottom: 6px;
-    font-size: 1rem;
-}
-
-/* ---------- Info rows (bio-data style) ---------- */
-.info-row {
-    display: flex;
-    padding: 9px 0;
-    border-bottom: 1px dashed #e5e8f0;
-    font-size: 0.98rem;
-}
-
-.info-row:last-child {
-    border-bottom: none;
-}
-
-.info-label {
-    width: 170px;
-    flex-shrink: 0;
-    color: #6b7280;
-    font-weight: 600;
-}
-
-.info-value {
-    color: #1f2937;
-}
-
-/* ---------- Skill chips ---------- */
-.chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.chip {
-    background-color: #eef2fb;
-    color: #2c3e66;
-    border: 1px solid #cfd9f0;
-    padding: 6px 14px;
-    border-radius: 20px;
-    font-size: 0.9rem;
-    font-weight: 500;
-}
-
-/* ---------- Home page ---------- */
-.profile-name {
-    font-size: 2rem;
-    color: #2c3e66;
-    margin-bottom: 4px;
-}
-
-.profile-role {
-    color: #4b5b82;
-    font-size: 1.05rem;
-    margin-bottom: 20px;
-}
-
-.highlight-box {
-    background-color: #eef2fb;
-    border-left: 4px solid #2c3e66;
-    padding: 16px 18px;
-    border-radius: 4px;
-    margin: 22px 0;
-}
-
-.button-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 24px;
-}
-
-.btn {
-    display: inline-block;
-    background-color: #2c3e66;
-    color: #ffffff;
-    padding: 10px 22px;
-    text-decoration: none;
-    border-radius: 5px;
-    font-size: 0.95rem;
-    font-weight: 500;
-}
-
-.btn:hover {
-    background-color: #1e2b4a;
-}
-
-.btn-outline {
-    background-color: #ffffff;
-    color: #2c3e66;
-    border: 1px solid #2c3e66;
-}
-
-.btn-outline:hover {
-    background-color: #eef2fb;
-}
-
-.welcome-text {
-    color: #5b667a;
-    margin-bottom: 0;
-}
-
-.home-title {
-    margin-bottom: 4px;
-}
-
-.home-card .highlight-box {
-    margin: 18px 0;
-    border-left-color: #0b3d6e;
-}
-
-.home-card .button-row {
-    margin-top: 20px;
-}
-
-.home-card .btn {
-    background-color: #0b3d6e;
-}
-
-.home-card .btn:hover {
-    background-color: #082e54;
-}
-
-.home-card .btn-outline {
-    background-color: #ffffff;
-    color: #0b3d6e;
-    border: 1px solid #0b3d6e;
-}
-
-.home-card .btn-outline:hover {
-    background-color: #eef2fb;
-}
-
-/* ---------- Bio-data card ---------- */
-.biodata-card {
-    background-color: #ffffff;
-    border-radius: 10px;
-    padding: 36px 40px;
-    max-width: 720px;
-    margin: 0 auto;
-    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
-}
-
-.biodata-title {
-    font-size: 1.75rem;
-    font-weight: 700;
-    color: #0b3d6e;
-    margin-bottom: 20px;
-    text-transform: none;
-    letter-spacing: 0;
-}
-
-.biodata-list p {
-    font-size: 1.02rem;
-    color: #333333;
-    margin-bottom: 12px;
-    line-height: 1.6;
-}
-
-.biodata-list p:last-child {
-    margin-bottom: 0;
-}
-
-.biodata-list strong {
-    color: #1f2937;
-    font-weight: 700;
-}
-
-/* ---------- Resume card (compact single-screen layout) ---------- */
-.resume-page .navbar {
-    padding: 8px 0;
-}
-
-.resume-page main {
-    padding: 14px 0;
-}
-
-.resume-page .footer {
-    padding: 10px 0;
-}
-
-.resume-card {
-    max-width: 900px;
-    padding: 18px 26px;
-}
-
-.resume-card .biodata-title {
-    font-size: 1.45rem;
-    margin-bottom: 10px;
-}
-
-.resume-section {
-    padding-top: 10px;
-    margin-top: 10px;
-    border-top: 1px solid #e8ecf4;
-}
-
-.resume-section:first-of-type {
-    padding-top: 0;
-    margin-top: 0;
-    border-top: none;
-}
-
-.resume-section h2 {
-    font-size: 1.02rem;
-    font-weight: 700;
-    color: #0b3d6e;
-    margin-bottom: 5px;
-    text-transform: none;
-    letter-spacing: 0;
-}
-
-.resume-section h3 {
-    font-size: 0.94rem;
-    margin-bottom: 2px;
-}
-
-.resume-section p {
-    color: #333333;
-    font-size: 0.87rem;
-    line-height: 1.4;
-    margin-bottom: 3px;
-}
-
-.resume-section p:last-child {
-    margin-bottom: 0;
-}
-
-.resume-card .chips {
-    gap: 6px;
-}
-
-.resume-card .chip {
-    padding: 3px 10px;
-    font-size: 0.82rem;
-}
-
-.resume-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-}
-
-.resume-interests {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2px 24px;
-    padding-left: 18px;
-}
-
-.resume-interests li {
-    font-size: 0.87rem;
-    margin-bottom: 0;
-    line-height: 1.45;
-}
-
-/* ---------- Student Name & USN ---------- */
-.student-info {
-    text-align: center;
-    color: #000000;
-    font-size: 1.05rem;
-    font-weight: 700;
-    line-height: 1.35;
-    margin-top: 18px;
-    margin-bottom: 0;
-}
-
-.resume-page .student-info {
-    font-size: 0.92rem;
-    margin-top: 10px;
-    line-height: 1.3;
-}
-
-/* ---------- Footer ---------- */
-.footer {
-    background-color: #2c3e66;
-    color: #c9d2e8;
-    text-align: center;
-    padding: 16px 0;
-    font-size: 0.88rem;
-}
-
-.footer p {
-    margin: 0;
-}
-
-/* ---------- Mobile ---------- */
 @media (max-width: 600px) {
-    .navbar .container {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .nav-menu {
-        width: 100%;
-        flex-wrap: wrap;
-    }
-
-    .nav-menu a {
-        padding: 7px 11px;
-        font-size: 0.9rem;
-    }
-
-    .card {
-        padding: 20px 18px;
-    }
-
-    .biodata-card {
-        padding: 24px 20px;
-    }
-
-    .biodata-title {
-        font-size: 1.45rem;
-    }
-
-    .resume-grid,
-    .resume-interests {
-        grid-template-columns: 1fr;
-    }
-
-    h1 {
-        font-size: 1.55rem;
-    }
-
-    .profile-name {
-        font-size: 1.6rem;
-    }
-
-    .info-row {
-        flex-direction: column;
-        gap: 2px;
-    }
-
-    .info-label {
-        width: auto;
-    }
-
-    .button-row .btn {
-        width: 100%;
-        text-align: center;
-    }
+  .nav-inner { flex-direction: column; align-items: flex-start; }
+  .card { padding: 22px 18px; }
+  .grid, .interests { grid-template-columns: 1fr; }
+  .btn { width: 100%; text-align: center; }
 }
