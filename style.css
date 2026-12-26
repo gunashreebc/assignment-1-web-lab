@@ -16,7 +16,7 @@ h1 { font-size: 1.75rem; color: #0b3d6e; margin-bottom: 20px; }
 .role { color: #4b5b82; font-size: 1.05rem; margin-bottom: 18px; }
 .box { background: #eef2fb; border-left: 4px solid #0b3d6e; padding: 16px 18px; border-radius: 4px; margin: 18px 0; }
 .box p { margin-bottom: 8px; }
-.muted { color: #5b667a; margin-bottom: 0 !important; }
+.box p:last-child { color: #5b667a; margin-bottom: 0; }
 .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
 .btn { background: #0b3d6e; color: #fff; padding: 10px 22px; text-decoration: none; border-radius: 5px; font-size: .95rem; }
 .btn:hover { background: #082e54; }
