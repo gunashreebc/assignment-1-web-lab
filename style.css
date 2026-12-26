@@ -1,47 +1,22 @@
 * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-body { background: #f2f4f8; color: #2f3542; line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
-.navbar, footer { background: #2c3e66; }
-.navbar { padding: 14px 0; position: sticky; top: 0; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
-.nav-inner { width: 90%; max-width: 1000px; margin: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-.brand { font-size: 1.25rem; font-weight: bold; color: #fff; }
-.menu, .btns { display: flex; gap: 6px; }
-.btns { flex-wrap: wrap; gap: 12px; margin-top: 20px; }
-.menu a { color: #d6dced; text-decoration: none; font-size: .95rem; padding: 8px 14px; border-radius: 4px; }
-.menu a:hover { background: #3d5588; color: #fff; }
-.menu a.active { background: #fff; color: #2c3e66; font-weight: 600; }
-main { flex: 1; padding: 35px 5% 50px; }
-.card { background: #fff; border-radius: 10px; padding: 36px 40px; max-width: 720px; margin: auto; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
-h1, section h2 { color: #0b3d6e; }
-h1 { font-size: 1.75rem; margin-bottom: 20px; }
-.title { margin-bottom: 4px; }
-.role { color: #4b5b82; font-size: 1.05rem; margin-bottom: 18px; }
-.box { background: #eef2fb; border-left: 4px solid #0b3d6e; padding: 16px 18px; border-radius: 4px; margin: 18px 0; }
-.box p { margin-bottom: 8px; }
-.box p:last-child, .bio p:last-child { margin-bottom: 0; }
-.box p:last-child { color: #5b667a; }
-.btn { background: #0b3d6e; color: #fff; padding: 10px 22px; text-decoration: none; border-radius: 5px; font-size: .95rem; }
-.btn:hover { background: #082e54; }
-.outline { background: #fff; color: #0b3d6e; border: 1px solid #0b3d6e; }
-.outline:hover { background: #eef2fb; }
-.bio p { font-size: 1.02rem; color: #333; margin-bottom: 12px; }
-.resume-page .navbar { padding: 8px 0; }
-.resume-page main { padding: 14px 5%; }
-.resume-page footer { padding: 10px 0; }
-.resume-card { max-width: 900px; padding: 18px 26px; }
-.resume-card h1 { font-size: 1.45rem; margin-bottom: 10px; }
-section { padding-top: 10px; margin-top: 10px; border-top: 1px solid #e8ecf4; }
-section:first-of-type { padding: 0; margin: 0; border: none; }
-section h2 { font-size: 1.02rem; margin-bottom: 5px; }
-section h3 { font-size: .94rem; color: #1f2937; margin-bottom: 2px; }
-section p { font-size: .87rem; color: #333; line-height: 1.4; margin-bottom: 3px; }
-.grid, .interests { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-.interests { gap: 2px 24px; padding-left: 18px; font-size: .87rem; }
-.student-info { text-align: center; color: #000; font-size: 1.05rem; font-weight: 700; line-height: 1.35; margin-top: 18px; }
-.resume-page .student-info { font-size: .92rem; margin-top: 10px; }
-footer { color: #c9d2e8; text-align: center; padding: 16px 0; font-size: .88rem; }
-@media (max-width: 600px) {
-  .nav-inner { flex-direction: column; align-items: flex-start; }
-  .card { padding: 22px 18px; }
-  .grid, .interests { grid-template-columns: 1fr; }
-  .btn { width: 100%; text-align: center; }
-}
+body { background: #f2f4f8; color: #2f3542; line-height: 1.45; min-height: 100vh; display: flex; flex-direction: column; }
+header, footer { background: #2c3e66; color: #fff; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 10px max(5%, calc(50% - 360px)); flex-wrap: wrap; gap: 10px; }
+.brand { font-size: 1.15rem; font-weight: bold; }
+.menu a { color: #d6dced; text-decoration: none; margin-left: 16px; padding-bottom: 3px; font-size: 0.92rem; }
+.menu a:hover, .menu a.active { color: #fff; border-bottom: 2px solid #fff; }
+main { flex: 1; padding: 14px 5%; }
+.card { background: #fff; border-radius: 10px; padding: 18px 26px; max-width: 720px; margin: 0 auto; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08); }
+h1, h2 { color: #0b3d6e; }
+h1 { font-size: 1.55rem; margin-bottom: 4px; }
+h2 { font-size: 1.02rem; margin-bottom: 2px; }
+h3 { color: #1f2937; font-size: 0.94rem; margin-bottom: 2px; }
+.role { color: #4b5b82; margin-bottom: 10px; }
+section { padding: 8px 0; border-bottom: 1px solid #d5dbe6; }
+p, li { font-size: 0.92rem; margin-bottom: 3px; }
+ul { padding-left: 20px; }
+.actions { margin-top: 14px; }
+.btn { display: inline-block; background: #0b3d6e; color: #fff; padding: 8px 16px; margin-right: 8px; text-decoration: none; font-size: 0.9rem; }
+.student-info { text-align: center; color: #000; font-weight: bold; margin-top: 14px; line-height: 1.3; font-size: 0.95rem; }
+footer { text-align: center; padding: 10px 0; font-size: 0.86rem; }
+@media (max-width: 600px) { .menu a { margin-left: 0; margin-right: 12px; } }
